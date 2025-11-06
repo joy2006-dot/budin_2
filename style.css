@@ -1,0 +1,11 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden; /* 隱藏滾動條 */
+  /* 使用一個更圓潤的字體作為備選 */
+  font-family: "Georgia", "Comic Sans MS", "Arial", sans-serif;
+}
+
+canvas {
+  display: block;
+}

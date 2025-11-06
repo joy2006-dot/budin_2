@@ -1,0 +1,6 @@
+"Question","OptionA","OptionB","OptionC","OptionD","Answer"
+"p5.js 的主要功能是什麼？","繪製 3D 模型","互動式繪圖與動畫","資料庫管理","伺服器端腳本","B"
+"在 p5.js 中，哪個函數只會執行一次？","draw()","loop()","setup()","update()","C"
+"用來載入 CSV 檔案的 p5.js 函數是？","readCSV()","loadData()","loadTable()","getTable()","C"
+"以下哪個選項是 p5.js 中用來設定背景顏色的函數？","bgcolor()","setBackground()","background(), 例如 background(220)","fill()","C"
+"HTML/CSS/JS 中，哪一個負責定義元素的視覺樣式，包含顏色、字體、排版等？","HTML","CSS","JavaScript","p5.js","B"
